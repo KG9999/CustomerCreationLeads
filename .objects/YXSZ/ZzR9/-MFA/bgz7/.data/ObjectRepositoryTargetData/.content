@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1TXK_3M1jESvsT9r5aT8QQ" Reference="JpbTZ3Cs7UWtet4sUqCqzw/bgz72_Tr3ky9Dh7y9Ik96Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="13022fea-cc87-4bb3-b893-575d79b51522" DesignTimeRectangle="708, 370, 525, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='EmailAddress' tag='INPUT' /&gt;" Guid="3eca23cf-3901-4397-91f0-474fd44a200e" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="13022fea-cc87-4bb3-b893-575d79b51522" DesignTimeRectangle="708, 333, 57, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Email' tag='LABEL' /&gt;" Guid="3ccf55d2-a0f2-424f-bff5-6ac12a636dca" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="85b224b2bcd64386da1f3c7b81db47bf.jpg" xmlns="">0lLqIS-1W3UKeT48NSp9zAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

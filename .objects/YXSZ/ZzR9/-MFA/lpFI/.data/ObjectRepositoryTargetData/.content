@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vYJRkPWPuEmkl3EH5h3k4g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="d4b5a797-484f-4d32-81cc-051d49ac75a8" DesignTimeRectangle="872, 888, 19, 19" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' tag='INPUT' type='radio' /&gt;" Guid="1256e9fb-408f-4e68-8c5e-8946de949561" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="42e821c7248bdbb6c58ff89a23e93481.jpg" xmlns="">0VVqza9QmF0K4P0Gfk7TSsw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

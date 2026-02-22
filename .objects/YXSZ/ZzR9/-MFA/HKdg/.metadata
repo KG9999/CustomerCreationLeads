@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check Promo",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "HKdgp0fTG0mLWR7nmM_A1Q",
+  "Reference": "JpbTZ3Cs7UWtet4sUqCqzw/HKdgp0fTG0mLWR7nmM_A1Q",
+  "ParentRef": "JpbTZ3Cs7UWtet4sUqCqzw/-MFA3wsmbUKPO7puRF8Yxg",
+  "Created": "2026-02-22T09:34:50.8434787Z",
+  "Updated": "2026-02-22T09:34:50.8434787Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

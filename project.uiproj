@@ -1,0 +1,6 @@
+{
+  "Name": "CustomerCreation",
+  "ProjectType": "Process",
+  "Description": "This Process creates customer in CRM application and sends a consolidated report.\r\nIt is a attended BOT.",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZlD1cOpsFEqjO1x-FFPaZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="622eb049-5f6b-4273-b35b-470698dbe523" DesignTimeRectangle="708, 268, 525, 50" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Add Customer' tag='H2' /&gt;" Guid="0406e6fe-3a2d-47c2-a955-b018656f0aaa" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="021559e30d644a10777f32832653e020.jpg" xmlns="">0M72WuKE99EOETiiLI9TDUg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

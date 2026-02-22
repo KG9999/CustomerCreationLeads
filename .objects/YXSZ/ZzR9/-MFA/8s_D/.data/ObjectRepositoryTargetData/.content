@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J4pUHW8T2kSWjxjCwYOhOA" Reference="JpbTZ3Cs7UWtet4sUqCqzw/EZeGTFBXyE63ypSzAxkSqw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="2707a847-96c6-4bbd-b650-c895a122d031" DesignTimeRectangle="708, 592, 525, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='LastName' tag='INPUT' /&gt;" Guid="cea0235a-fa4f-44d9-a984-04d0ecfc1796" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2707a847-96c6-4bbd-b650-c895a122d031" DesignTimeRectangle="708, 555, 107, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Last Name' tag='LABEL' /&gt;" Guid="972547af-aa15-4cc0-9bb9-cea3360a54d5" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="41a3c859b8f4071c71f7acac4e671251.jpg" xmlns="">03ZGnk0seIEyQu420xMoJ7g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

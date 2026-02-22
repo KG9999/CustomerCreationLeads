@@ -1,0 +1,42 @@
+[
+  {
+    "Constant": false,
+    "Name": "TimeoutXL",
+    "TypeFullyQualifiedName": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "60",
+    "IsLiteral": true
+  },
+  {
+    "Constant": false,
+    "Name": "TimeoutL",
+    "TypeFullyQualifiedName": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "30",
+    "IsLiteral": true
+  },
+  {
+    "Constant": false,
+    "Name": "TimeoutS",
+    "TypeFullyQualifiedName": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "5",
+    "IsLiteral": true
+  },
+  {
+    "Constant": false,
+    "Name": "TimeoutM",
+    "TypeFullyQualifiedName": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "10",
+    "IsLiteral": true
+  },
+  {
+    "Constant": false,
+    "Name": "TimeoutXS",
+    "TypeFullyQualifiedName": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "1",
+    "IsLiteral": true
+  }
+]

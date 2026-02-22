@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sqJMgWfaQ0m7ccPOP69sgw" Reference="JpbTZ3Cs7UWtet4sUqCqzw/q1sqJUCgmku9Ho5cwh5GGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/login.html" CVScreenId="71f9d8af-ec50-472f-892d-fc4ea685f0a1" CvElementArea="706, 598, 108, 53" CvTextArea="725, 614, 69, 19" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="706, 598, 108, 54" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="8288e03c-adb9-4797-90bb-a50a0453a04d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Login' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4a11afdb6c192c7e5bc771617815c0ef.jpg" xmlns="">0SDCiH-VWM0evshJF9YZgGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

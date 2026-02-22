@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Customers",
+  "Type": "Screen",
+  "Id": "-MFA3wsmbUKPO7puRF8Yxg",
+  "Reference": "JpbTZ3Cs7UWtet4sUqCqzw/-MFA3wsmbUKPO7puRF8Yxg",
+  "ParentRef": "JpbTZ3Cs7UWtet4sUqCqzw/ZzR94GuIAEWAC2iU5KwKeg",
+  "Created": "2026-02-22T07:23:28.3836364Z",
+  "Updated": "2026-02-22T07:23:28.3836364Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

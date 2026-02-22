@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign In",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "A8kPpbMx4EKxGo70Mj8Tzw",
+  "Reference": "JpbTZ3Cs7UWtet4sUqCqzw/A8kPpbMx4EKxGo70Mj8Tzw",
+  "ParentRef": "JpbTZ3Cs7UWtet4sUqCqzw/a941K--gsUSfa3VXprmzng",
+  "Created": "2026-02-22T05:43:18.3067585Z",
+  "Updated": "2026-02-22T05:43:18.3067585Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

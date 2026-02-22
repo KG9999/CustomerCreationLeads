@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New Customer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "RcqMKuSNcE-JT5nUFcn9sw",
+  "Reference": "JpbTZ3Cs7UWtet4sUqCqzw/RcqMKuSNcE-JT5nUFcn9sw",
+  "ParentRef": "JpbTZ3Cs7UWtet4sUqCqzw/_3o_uhRqh0eYCNPR54KBCQ",
+  "Created": "2026-02-22T09:15:29.9583694Z",
+  "Updated": "2026-02-22T09:15:29.9583694Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

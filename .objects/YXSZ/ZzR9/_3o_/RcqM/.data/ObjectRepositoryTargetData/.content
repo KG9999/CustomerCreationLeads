@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="19oE3zK0iUW5CojF7cE4Bg" Reference="JpbTZ3Cs7UWtet4sUqCqzw/RcqMKuSNcE-JT5nUFcn9sw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/customers.html" CVScreenId="0b6d2562-6848-4748-8874-78ef792006a3" DesignTimeRectangle="139, 328, 176, 44" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='new-customer' tag='A' /&gt;" Guid="572e4a73-6fb7-482b-842b-279bbdb43969" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e3b4c989ad52d193ebc2578f9ba8473e.jpg" xmlns="">0OPUXwDwHM0-y6UcJUm1Fmg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

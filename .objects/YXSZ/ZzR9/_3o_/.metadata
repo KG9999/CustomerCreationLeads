@@ -1,0 +1,15 @@
+﻿{
+  "Name": "CustomersScreen",
+  "Type": "Screen",
+  "Id": "_3o_uhRqh0eYCNPR54KBCQ",
+  "Reference": "JpbTZ3Cs7UWtet4sUqCqzw/_3o_uhRqh0eYCNPR54KBCQ",
+  "ParentRef": "JpbTZ3Cs7UWtet4sUqCqzw/ZzR94GuIAEWAC2iU5KwKeg",
+  "Created": "2026-02-22T09:15:22.15009Z",
+  "Updated": "2026-02-22T09:15:25.8984177Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

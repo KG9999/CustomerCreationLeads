@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eR3ucwCVIkGr5hfiRy4iCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/customer-success.html" CVScreenId="aa31073f-ff61-4e65-b6fe-8c66936866cb" DesignTimeRectangle="127, 238, 1665, 56" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='Success' tag='DIV' /&gt;" Guid="63042d90-ec6d-4671-af40-bb060ecef0cc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f5b728def7bd77d5c12960dd586ad16e.jpg" xmlns="">0J36r_boSPE2U6PLWBbY-SQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

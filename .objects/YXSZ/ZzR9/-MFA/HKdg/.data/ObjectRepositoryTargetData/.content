@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Zw7Qe9q0KUyC6y8w21NPJw" Reference="JpbTZ3Cs7UWtet4sUqCqzw/HKdgp0fTG0mLWR7nmM_A1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/add-customer.html" CVScreenId="ebb2c5b1-8365-4f57-8585-1c41abd7f15b" DesignTimeRectangle="708, 944, 20, 19" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='checkbox' /&gt;" Guid="f77d6eda-8461-4751-8fea-402da73b009e" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customer Service - Add Customer' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ebb2c5b1-8365-4f57-8585-1c41abd7f15b" DesignTimeRectangle="708, 938, 525, 33" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl tag='DIV' aaname='*Add to promotional list*' /&gt;" Guid="de109fd1-49f1-4986-8753-39d172cf8c85" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="10b0cb6185015721d07a609546ef0744.jpg" xmlns="">0yZ1uaFf4XEuzrOIWhbtHhw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

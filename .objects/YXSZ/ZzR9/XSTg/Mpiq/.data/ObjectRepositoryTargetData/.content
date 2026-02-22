@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rGFpZ6Sq90C_XTZqF6cjVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="automationplayground.com/crm/customers.html" CVScreenId="ad90f076-219d-42ed-843c-d1e460dcc3a8" CvElementArea="137, 326, 179, 47" CvTextArea="156, 339, 143, 19" CvTextArgument="New Customer" CvType="Button" DesignTimeRectangle="137, 325, 179, 47" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="942af6bd-3b60-4795-8aba-90a4ad2a8a9a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers' /&gt;" SearchSteps="CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d6cf1139e3923417cc3c7f6c3dfb822c.jpg" xmlns="">0etxy0hQf90ujMyvWqefItg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
